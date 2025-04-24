@@ -16,7 +16,7 @@ chmod +x scripts/*.sh
 sudo ./scripts/setup_network.sh
 sudo ./scripts/system_update.sh
 
-📁 Wiki Pages Outline:
+##📁 Wiki Pages Outline:
 1. Home
 
  * Overview of the lab
